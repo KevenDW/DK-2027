@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DJ DK Experience</title>
+<meta name="description" content="DK, DJ Open Format. A arte de transformar qualquer ambiente em uma festa inesquecível.">
+<meta name="theme-color" content="#05040b">
+<link rel="preload" as="image" href="img/p1-hero-2.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="gated">
+
+<!-- 00 · ENTRADA -->
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-inner">
+    <div class="glitch-img gate-logo" aria-hidden="true">
+      <img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt="">
+    </div>
+    <h1 id="gate-title" class="spaced">DJ · OPEN FORMAT</h1>
+    <button class="play-big" id="enter-sound" type="button">
+      <span class="ring" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+      <span class="spaced">Iniciar experiência</span>
+    </button>
+    <p class="gate-sub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9Z"/></svg>
+      Melhor com fones de ouvido
+    </p>
+    <button class="linkish" id="enter-quiet" type="button">Entrar sem som</button>
+  </div>
+</div>
+
+<div id="progress" aria-hidden="true"><i></i></div>
+
+<header id="top">
+  <a class="mark" href="#intro" aria-label="Voltar ao início">DK</a>
+  <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="menu-label">Menu</span><span class="burger" aria-hidden="true"><i></i><i></i></span>
+  </button>
+</header>
+
+<div id="menu" hidden>
+  <nav aria-label="Seções">
+    <ol>
+      <li><button type="button" data-go="0"><span class="n">01</span>Intro</button></li>
+      <li><button type="button" data-go="1"><span class="n">02</span>Open Format</button></li>
+      <li><button type="button" data-go="2"><span class="n">03</span>Live Experience</button></li>
+      <li><button type="button" data-go="3"><span class="n">04</span>Quem é DK?</button></li>
+      <li><button type="button" data-go="4"><span class="n">05</span>Trajetória</button></li>
+      <li><button type="button" data-go="5"><span class="n">06</span>Booking</button></li>
+    </ol>
+  </nav>
+  <div class="menu-foot">
+    <button class="btn primary" type="button" data-go="5">Contato</button>
+    <div class="menu-links">
+      <button class="linkish" id="mode" type="button">Versão PDF</button>
+      <a class="linkish" href="DJ_DK_2026.pdf" download>Baixar PDF</a>
+    </div>
+  </div>
+</div>
+
+<nav id="timeline" aria-label="Progresso">
+  <button type="button" data-go="0"><span>Intro</span></button>
+  <button type="button" data-go="1"><span>Open Format</span></button>
+  <button type="button" data-go="2"><span>Live Experience</span></button>
+  <button type="button" data-go="3"><span>Quem é DK?</span></button>
+  <button type="button" data-go="4"><span>Trajetória</span></button>
+  <button type="button" data-go="5"><span>Booking</span></button>
+  <i class="story" aria-hidden="true"></i>
+</nav>
+
+<main id="story">
+
+  <!-- 01 · INTRO -->
+  <section class="scene" id="intro" aria-label="Intro">
+    <div class="stage">
+      <img class="s1-blur" src="img/p1-hero-2.webp" alt="" aria-hidden="true">
+      <div class="s1-frame">
+        <div class="glitch-img s1-logo" aria-hidden="true"><img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt=""></div>
+        <img class="s1-photo" src="img/p1-hero-2.webp" alt="DK de jaqueta preta estendendo a mão para a câmera, sob luz azul e rosa">
+      </div>
+      <div class="s1-copy">
+        <p class="spaced s1-kicker">DJ · OPEN FORMAT</p>
+        <p class="s1-tag" data-words>A arte de transformar qualquer ambiente em uma <strong>festa inesquecível.</strong></p>
+      </div>
+      <p class="hint spaced">Role para entrar na pista</p>
+      <div class="s1-pre" aria-hidden="true">
+        <span class="pre-line"></span>
+        <div class="glitch-img pre-logo"><img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt=""><img src="img/p1-logo.webp" alt=""></div>
+        <span class="pre-beats"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="pre-label spaced">Starboy · The Weeknd feat. Daft Punk</span>
+      </div>
+      <div class="s1-flash" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 02 · OPEN FORMAT -->
+  <section class="scene" id="open-format" aria-label="Open Format">
+    <div class="stage">
+      <div class="s2-light" aria-hidden="true"></div>
+      <div class="s2-photos" aria-hidden="true"></div>
+      <div class="s2-copy">
+        <h2 class="s2-title"><span class="spaced open">OPEN</span><img class="format" src="img/p2-format.webp" alt="FORMAT"></h2>
+        <span class="rule"></span>
+        <p class="s2-text">Cada pista pede uma energia diferente.<br>O repertório muda.<br>A leitura também.</p>
+        <p class="s2-genres spaced">Funk · Pop · Hip-Hop · Eletrônico · Reggaeton · Rock · Brasilidades</p>
+      </div>
+      <div class="dial-wrap">
+        <div class="dial" role="group" aria-label="Seletor de estações">
+          <div class="dial-ring" aria-hidden="true"></div>
+          <div class="dial-knob" aria-hidden="true"><i class="needle"></i></div>
+          <div class="dial-center" aria-hidden="true">
+            <span class="dial-n">01</span>
+            <span class="dial-genre">Pop</span>
+          </div>
+          <!-- station buttons are generated from config.js -->
+        </div>
+        <p class="dial-track"><span class="spaced">Na pista</span> <b class="dial-track-name">Starboy</b></p>
+      </div>
+      <p class="s2-punch"><span class="pl pl1">Não existe<br>set pronto.</span><span class="pl pl2"><span class="grad">Existe<br>a pista.</span></span></p>
+    </div>
+  </section>
+
+  <!-- 03 · LIVE EXPERIENCE -->
+  <section class="scene" id="live" aria-label="Live Experience">
+    <div class="stage">
+      <div class="live-layer live-perf"></div>
+      <div class="live-layer live-frag"></div>
+      <div class="live-layer live-crowd"></div>
+      <div class="live-shade" aria-hidden="true"></div>
+      <p class="live-kicker spaced">Live Experience</p>
+      <ul class="live-words" aria-label="Pilares">
+        <li>Música.</li><li>Pessoas.</li><li>Energia.</li><li>Conexão.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 04 · QUEM É DK? -->
+  <section class="scene" id="quem" aria-label="Quem é DK?">
+    <div class="stage">
+      <div class="s3-photo-wrap"><!-- fotos montadas a partir de DK_MEDIA.quem --></div>
+      <div class="s3-copy">
+        <h2 class="s3-title"><span class="spaced">QUEM É</span>
+          <span class="s3-dk"><span class="glitch-img" aria-hidden="true"><img src="img/p3-dk.webp" alt=""><img src="img/p3-dk.webp" alt=""><img src="img/p3-dk.webp" alt=""></span><span class="sr">DK</span><span class="q">?</span></span>
+        </h2>
+        <div class="s3-text">
+          <p data-words><span class="pn">01</span>DK é um <strong>DJ Open Format</strong> que transforma qualquer ambiente através da música.</p>
+          <p data-words><span class="pn">02</span>Com sets dinâmicos, transita entre diferentes estilos e gera <strong>conexões reais</strong> na pista, criando experiências únicas para cada tipo de evento.</p>
+          <p data-words><span class="pn">03</span>Seja em festas, clubes, casamentos ou eventos corporativos, o objetivo é sempre o mesmo: manter a <strong>energia</strong> no lugar certo e fazer cada momento ser <strong>memorável</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · TRAJETÓRIA -->
+  <section class="scene" id="trajetoria" aria-label="Trajetória">
+    <div class="stage">
+      <img class="s4-photo" src="img/p4-photo-2.webp" alt="DK agachado diante de uma fachada de vidro, estendendo as duas mãos para a câmera" loading="lazy">
+      <div class="s4-marquee" aria-hidden="true">
+        <span class="mq mq1">Audiovisual · Audiovisual · Audiovisual · Audiovisual ·</span>
+        <span class="mq mq2">Música · Música · Música · Música · Música · Música ·</span>
+      </div>
+      <p class="s4-kicker spaced">Trajetória</p>
+      <div class="s4-copy">
+        <div class="stat s1st">
+          <p class="num"><b data-count="10">0</b></p>
+          <p class="unit spaced">anos</p>
+          <p class="lede">comunicando através do <strong>audiovisual</strong>.</p>
+        </div>
+        <div class="stat s2nd">
+          <p class="num"><b data-count="5">0</b></p>
+          <p class="unit spaced">anos</p>
+          <p class="lede">conectando pessoas através da <strong>música</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 · BOOKING -->
+  <section class="scene" id="booking" aria-label="Booking">
+    <div class="stage">
+      <img class="s5-photo" src="img/p5-photo.webp" alt="DK em preto e branco, estendendo a mão aberta em direção à câmera" loading="lazy">
+      <div class="s5-ui">
+      <div class="s5-copy">
+        <div class="glitch-img s5-logo" aria-hidden="true"><img src="img/p5-logo.webp" alt=""><img src="img/p5-logo.webp" alt=""><img src="img/p5-logo.webp" alt=""></div>
+        <h2 class="booking-title">Nos vemos<br><span class="grad">na pista.</span></h2>
+        <ul class="socials">
+          <li><a class="soc soc-wa" href="https://wa.me/5511977482088" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+            <span class="soc-name">WhatsApp</span><span class="soc-id">(11) 97748-2088</span></a></li>
+          <li><a class="soc soc-ig" href="https://www.instagram.com/dk_uncut/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 3.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1v8c-.1 2.7-1.4 4-4.1 4.1h-8c-2.7-.1-4-1.4-4.1-4.1v-8C4 5.3 5.3 4 8 3.9h4m0-1.8H7.9C4.3 2.2 2.2 4.3 2 7.9v8.2c.2 3.6 2.3 5.7 5.9 5.9h8.2c3.6-.2 5.7-2.3 5.9-5.9V7.9C21.8 4.3 19.7 2.2 16.1 2H12Z"/></svg>
+            <span class="soc-name">Instagram</span><span class="soc-id">@dk_uncut</span></a></li>
+          <li><a class="soc soc-sp" href="https://open.spotify.com/user/31jcij3ezdej7m5b3tizcz7gmegu" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.6 14.4a.6.6 0 0 1-.9.2c-2.3-1.4-5.3-1.8-8.8-1a.6.6 0 1 1-.3-1.2c3.8-.9 7.1-.5 9.8 1.1.3.2.4.6.2.9Zm1.2-2.7a.8.8 0 0 1-1.1.3c-2.7-1.6-6.7-2.1-9.8-1.2a.8.8 0 1 1-.5-1.5c3.6-1.1 8-.6 11.1 1.3.4.2.5.7.3 1.1Zm.1-2.8C14.7 9 9.4 8.8 6.3 9.7a.9.9 0 1 1-.5-1.8c3.5-1.1 9.4-.9 13 1.3a.9.9 0 1 1-.9 1.7Z"/></svg>
+            <span class="soc-name">Spotify</span><span class="soc-id">Perfil do DK</span></a></li>
+        </ul>
+      </div>
+      <div class="s5-sets">
+        <p class="spaced s5-kicker">Sets mixados · ouça agora</p>
+        <iframe class="sp-embed" title="Playlist mixada do DK no Spotify (1)" data-src="https://open.spotify.com/embed/playlist/2Vv4ZLM1K56Msp2xyl9QgZ?utm_source=generator&amp;theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe class="sp-embed" title="Playlist mixada do DK no Spotify (2)" data-src="https://open.spotify.com/embed/playlist/7bxtQuPNNesFBFvFZct52K?utm_source=generator&amp;theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <a class="linkish pdf-dl" href="DJ_DK_2026.pdf" download>Baixar o media kit (PDF)</a>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="pdf" hidden aria-label="Versão PDF">
+  <img src="img/page1.webp" alt="Página 1: capa DK, DJ Open Format" loading="lazy">
+  <img src="img/page2.webp" alt="Página 2: Open Format" loading="lazy">
+  <img src="img/page3.webp" alt="Página 3: Quem é DK?" loading="lazy">
+  <img src="img/page4.webp" alt="Página 4: 10 anos e 5 anos" loading="lazy">
+  <img src="img/page5.webp" alt="Página 5: Booking" loading="lazy">
+  <a class="btn ghost" href="DJ_DK_2026.pdf" download>Baixar PDF</a>
+</section>
+
+<aside id="player" aria-label="Player">
+  <span class="disc" aria-hidden="true"><span class="vinyl"><span class="label">DK</span></span></span>
+  <div class="np">
+    <span class="np-kicker"><span class="np-state">Som desligado</span> <em class="np-preview" title="Áudio final ainda não entregue: tocando uma prévia sintetizada">prévia</em></span>
+    <span class="np-title">Starboy</span>
+    <span class="np-artist">The Weeknd feat. Daft Punk</span>
+  </div>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+  <button class="sound-btn" id="sound" type="button" aria-pressed="false" aria-label="Ligar o som">
+    <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Zm-2.5-8.8v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6Z"/></svg>
+    <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.6 3 2.7-2.7-1.1-1.1-2.7 2.7-2.7-2.7-1.1 1.1 2.7 2.7-2.7 2.7 1.1 1.1 2.7-2.7 2.7 2.7 1.1-1.1-2.7-2.7Z"/></svg>
+  </button>
+</aside>
+
+<div id="cursor" aria-hidden="true"></div>
+<div class="edges" aria-hidden="true"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
